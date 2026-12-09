@@ -1,8 +1,6 @@
 <div align="center">
 
-# Scott Sheble
-
-**Software Engineer | Full-Stack & iOS Development**
+# Scott Sheble | **Software Engineer | Full-Stack & iOS Development**
 
 [scott.sheble@gmail.com](mailto:scott.sheble@gmail.com) · [scott-sheble.github.io](https://scott-sheble.github.io/) · [linkedin.com/in/scott-sheble](https://www.linkedin.com/in/scott-sheble)
 
