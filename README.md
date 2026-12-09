@@ -8,12 +8,10 @@
 
 <img width="97%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
 
-## Development Activity
+## Development Activity | Technology Stack
 
 <img width="48%" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
 <img width="48%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
-
-## Technology Stack
 
 <img src="https://skillicons.dev/icons?i=python,swift,rust,c,cpp,go,js,ts&theme=dark" />
 
