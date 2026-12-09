@@ -6,16 +6,17 @@
 
 [Portfolio](https://scott-sheble.github.io/) • [LinkedIn](https://www.linkedin.com/in/scott-sheble)
 
-## Technology Stack
-
-![Skills](https://skillicons.dev/icons?i=python,swift,rust,c,cpp,go,js,ts,react,nextjs,nodejs,docker,kubernetes,git,linux,bash&perline=8&theme=dark)
-
 ## GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=scott-sheble&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=scott-sheble&theme=tokyonight)
 
 ## Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=scott-sheble&layout=donut&theme=tokyonight&langs_count=10&hide_border=true)
+![Languages by Repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=scott-sheble&theme=tokyonight)
+![Languages by Commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=scott-sheble&theme=tokyonight)
 
-</div> 
+## Development Activity
+
+![Activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=scott-sheble&theme=tokyonight)
+
+</div>
