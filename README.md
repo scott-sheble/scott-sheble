@@ -1,6 +1,6 @@
 <div align="center">
 
-# Scott Sheble | ** Full-Stack Software Engineer **
+# Scott Sheble | Full-Stack Software Engineer
 
 [scott.sheble@gmail.com](mailto:scott.sheble@gmail.com) · [scott-sheble.github.io](https://scott-sheble.github.io/) · [linkedin.com/in/scott-sheble](https://www.linkedin.com/in/scott-sheble)
 
